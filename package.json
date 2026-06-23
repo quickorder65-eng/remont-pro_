@@ -1,0 +1,10 @@
+{
+  "name": "remont-demo-crm-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium renovation landing page with manager bot and Google Sheets CRM via Apps Script/Vercel API.",
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node --check script.js && node --check api.js && node --check api/save-lead.js"
+  }
+}
